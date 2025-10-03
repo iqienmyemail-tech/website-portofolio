@@ -11,6 +11,7 @@
       crossorigin="anonymous"
     />
     <link rel="icon" href="MyPhoto.ico" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <style>
       section {
         scroll-margin-top: 50px;
@@ -38,11 +39,18 @@
           align-items: center;
           gap: 10px;
         }
+
+        .btn-xs {
+          padding: 0.05rem 0.5rem;
+          font-size: 50%;
+          line-height: 0;
+        }
+
     </style>
   </head>
   <body>
     <!-- navbar start -->
-    <nav class="navbar navbar-expand-sm bg-white fixed-top">
+    <nav class="navbar navbar-expand-sm bg-white fixed-top" style="z-index: 1030;">
       <div class="container border-bottom border-2 shadow-sm">
         <a class="navbar-brand" href="#"><b>MUTTAQIEN</b> &trade;</a>
         <button
@@ -75,10 +83,18 @@
       </div>
     </nav>
     <!-- navbar end -->
+    <!-- Google Search Form start-->
+    <div class="container mt-3 pb-3 pt-5 d-flex justify-content-end fixed-top bg-white" style="z-index: 1020;">
+      <form action="https://www.google.com/search" method="GET" target="_blank" class="d-flex justify-content-end">
+        <input class="form-control me-2 col-auto" style="font-size: 50%;" type="text" name="q" placeholder="*Google search..." required width="m-2">
+        <button class="btn btn-primary btn-xs" type="submit"><i class="bi bi-search"></i></button>
+      </form>
+    </div>
+    <!-- Google Search Form end --> 
     <!-- hero banner start -->
-     <section class="p-5 mt-5 text-center text-sm-start">
+     <section class="p-5 pt-5 mt-5 text-center text-sm-start">
         <div class="container">
-            <div class="d-sm-flex">
+            <div class="d-sm-flex"> 
                 <div class="p-3">
                     <img src="MyPhoto.jpeg" alt="muttaqien" width="300px" class="rounded-circle border border-5">
                 </div>
@@ -369,7 +385,7 @@
       crossorigin="anonymous"
     ></script>
     <script>
-      document.addEventListener('DOMContentLoaded , )
+      document.addEventListener('DOMContentLoaded' ,)
     </script>
   </body>
 </html>
